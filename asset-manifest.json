@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/product-card-exp3-new/static/css/main.ffdcfd53.css",
+    "main.js": "/product-card-exp3-new/static/js/main.f8032745.js",
+    "index.html": "/product-card-exp3-new/index.html",
+    "main.ffdcfd53.css.map": "/product-card-exp3-new/static/css/main.ffdcfd53.css.map",
+    "main.f8032745.js.map": "/product-card-exp3-new/static/js/main.f8032745.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ffdcfd53.css",
+    "static/js/main.f8032745.js"
+  ]
+}
