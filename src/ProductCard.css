@@ -1,0 +1,38 @@
+.card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 20px;
+  background: #f2f4f7;
+  box-shadow: 5px 5px 15px #d1d5db, -5px -5px 15px #ffffff;
+  text-align: center;
+}
+
+.img-box {
+  height: 120px;
+  border-radius: 15px;
+  background: linear-gradient(#dbeafe, #bfdbfe);
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.stock {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.in {
+  background: #d1fae5;
+  color: green;
+}
+
+.out {
+  background: #fee2e2;
+  color: red;
+}
